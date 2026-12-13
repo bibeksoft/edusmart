@@ -1,0 +1,4 @@
+-- Optional: create a starter Grade 2 curriculum after creating a school.
+-- Run as an authenticated school admin/teacher in the SQL editor only after
+-- replacing SCHOOL_UUID with the target tenant ID. RLS still applies to API usage.
+-- Prefer adding subjects/topics from a protected admin UI in a later iteration.
