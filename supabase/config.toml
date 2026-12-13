@@ -1,0 +1,7 @@
+project_id = "edusmart"
+
+[functions.analyse-learning]
+verify_jwt = false
+
+[functions.import-csv]
+verify_jwt = false
